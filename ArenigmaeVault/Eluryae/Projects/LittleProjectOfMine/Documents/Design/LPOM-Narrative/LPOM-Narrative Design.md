@@ -934,7 +934,7 @@ The player will be **able to go up** the volcano with it, but will be quickly **
 The Infernal Caverns are a **hollow** part of the Grand Volcano, at first it seems only like **caverns of black rocks**, but it quicklyt reveal itself to contain **lava lakes and rivers**.
 
 ![[VolcanoCaverns.png|500]]
-It also contains huge amount of Obsidian Glass.
+It contains huge amount of Obsidian Glass, also called **black gold**.
 
 ![[ObsidianGlass.png|200]]
 

@@ -217,9 +217,13 @@ They can **run** as well, wich is the **base movement**.
 
 ![[CharacterControllerUnity.png|500]]
 
-#### Roll
-The player can **roll** and gain a **small speed boost**, and go back to their base speed rapidly.
-![[RollingMechanic.png|500]]
+#### Sprinting
+The player can **tap repeateadly** the given input to **add to their speed** to sprint until it reaches a **X maximum amount of speed**.
+
+**X can be upped** a bit if they **tap in rythm**, the **more precise the rythm is**, the more X will go, to itself a **max Y value**. This applying to an exponential curve.
+
+![[ExponentialCurveMathGraph.png|352]]
+
 #### Ledges
 The player **automatically jump** from ledges.
 
@@ -230,6 +234,8 @@ Grab onto **ledges and move** on them left and right.
 #### Climb
 The player can **climb on given surfaces**, not all of them, but very specific one.
 It is **not a core mechanic**, but something that allows for **verticality**.
+
+They can jump from a climbable surface a bit upward on the other side, allowing for wall jumping.
 
 ![[ClimbingBOTW.png|500]]
 They **automatically climb** on big enough object.
@@ -285,6 +291,9 @@ The player can obtain boots that allows them to **stick on given surfaces** (met
 
 More precisely, the boots create a **magnetic field** around the player, the boots **limits their attacks** possibility. But still **allows them to use their other objects**.
 
+Contrary to games like Twilight Princess who gives the character a very heavy and difficult way to move, the purpose of the boots here are to be able to move around in a similar way to Mario Galaxy for example.
+
+https://www.youtube.com/watch?v=QLH_0T_xv3I
 #### Spirit
 In spirit form, the player **cannot climb** or **jump** anymore. They are "attached" to the ground.
 
@@ -311,7 +320,7 @@ Their mount will automatically **go to said point**, the player can then do othe
 
 **Calm music** will play during those moment, and **monsters will ignore the player, unless the player attacks** them or *push* it's mount.
 
-The auto path is **cancelled** if the player **move the mount away from the path** of the fields.
+The auto path is **cancelled** if the player **move the mount away from the path** of the fields or *push* it.
 
 ---
 The mount can be "pushed" to **accelerate momentarily** by using a stamina point, at the peak of it's speed, the mount will knock enemies down, and **break walls**.

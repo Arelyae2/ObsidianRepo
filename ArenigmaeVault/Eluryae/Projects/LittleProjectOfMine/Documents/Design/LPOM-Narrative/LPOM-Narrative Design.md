@@ -1278,7 +1278,7 @@ They inhabit the **grand caverns** of Elury, and send travelers all around the w
 
 #### Physicality
 
-They can be **from 2 meters to 5 in height**, and are naturally muscular.
+They can be **from 5 meters to 6 in height**, and are naturally muscular.
 
 They are an **androgynous** species, **male and female are not discernable**.
 

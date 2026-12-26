@@ -1,4 +1,21 @@
 
+## Localization Tables Hierarchy
+
+- Cinematic
+	- Scene
+		- Subtitles
+	- Character's name
+- Dialogue
+	- Region (The Scene)
+		- Character
+			- Line
+	- 
+- UI
+	- Menu
+	- HUD
+
+## Name Table
+
 | English                    | French                     | Other |
 | -------------------------- | -------------------------- | ----- |
 | Golden Corruption          | Corruption d'Or            |       |

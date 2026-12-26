@@ -4,12 +4,12 @@
 - Mousseur a lait
 - **Grand tableau véléda sur pied**
 - Aspirateur
-- Set de poêle
-- Set de casserole
+- **Set de poêle**
+- **Set de casserole**
 - **Chaise de bureau**
 - Thermomix...
 - éclairage photo led 3 points
-- Bande Led continu connectée
+- **Bande Led continu connectée**
 - Set d'enceinte
 - Sodastream et bouteilles en verre
 - Ventilateur de plafond

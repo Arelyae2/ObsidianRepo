@@ -1004,13 +1004,13 @@ After the player's action to wake up the [[#Grand Eluryian Volcano]], and **redi
 
 #### Grand Eluryian Rivers
 
-A set of **water bodies** that courses through hyrules.
+A set of **water bodies** that courses through Elury.
 
 ![[WaterRiverBOTW.png]]
 
 #### Lost Mountains
 
-The lost mountains are a small chains of **high mountains** at the **north west** of the realm. Nature seems to be banished from it, containing no traces of plant, only dead animals and giant skeleton.
+The lost mountains are a small chains of **high mountains** at the **north west** of the realm. Nature seems to be banished from it, containing no traces of plant, only dead animals and giant dragon skeleton.
 
 ![[BlackAndWhiteMountains.png|700]]
 
@@ -1278,7 +1278,7 @@ They inhabit the **grand caverns** of Elury, and send travelers all around the w
 
 #### Physicality
 
-They can be **from 2 meters to 5 in height**, and are naturally muscular.
+They can be **from 5 meters to 6 in height**, and are naturally muscular.
 
 They are an **androgynous** species, **male and female are not discernable**.
 

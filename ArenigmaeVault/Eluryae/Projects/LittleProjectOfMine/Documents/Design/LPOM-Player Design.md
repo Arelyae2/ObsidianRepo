@@ -222,6 +222,10 @@ The player can **tap repeateadly** the given input to **add to their speed** to 
 
 **X can be upped** a bit if they **tap in rythm**, the **more precise the rythm is**, the more X will go, to itself a **max Y value**. This applying to an exponential curve.
 
+The precision of the rythm is determined by mesuring the time between every input tap.
+
+If the timing between them is too fast or too slow, then we not take it into account for X boost.
+
 ![[ExponentialCurveMathGraph.png|352]]
 
 #### Ledges

@@ -210,21 +210,25 @@ Je pense que vous comprenez a comprendre le pattern, voire même avant de commen
 Parce que OH mon dieu qu'est ce qu'on peut observer encore plus ce problème 6 ans plus tard.
 ## Tears Of The Kingdom
 
-Ce jeu est l'exemple parfait du problème de Nintendo, c'est, un paquet d'or en terme de gameplay, c'est la montagne solitaire du jeu vidéo.
+Ce jeu est l'exemple parfait du problème de Nintendo, c'est, un paquet d'or en terme de promesse, c'est la montagne solitaire de l'illusion.
 
-Même si il y a quand même beaucoup de problèmes de design qui fait que je préfèrerais toujours BOTW, les voicis. 
+Il y a beaucoup, beaucoup, de problèmes de design qui fait que je préfèrerais toujours BOTW, les voicis. 
 
 - Répétition du roster des ennemis par rapport à BOTW
 - Tous les sanctuaires peuvent être cheese en moins de 5 secondes
 - Les profondeurs sont nulles
 - La structure est la même
+- C'est du copié collé mal fait
 - Les dongeons sont ennuyants
 - Les quêtes secondaires sont nulles et pas intéressantes
 - Le ciel est pas assez exploité
 - La map est la même que botw
 - Donc l'exploration est inutile
+- C'est du copié collé
 - Les mécaniques principales rendent le joueur trop puissant
 - C'est trop un jeu vidéo (lié a la vidéo)
+- 70 balles
+- C'est du ptn de copié collé
 
 Bonne lecture.
 
@@ -234,7 +238,7 @@ Donc, le gameplay, est super, et à l'opposé du spectre, on a l'histoire.
 
 *C'est vraiment un gros tas de merde*
 
-Pour cette courte partie je vais m'appuyer un peu sur le travail et l'observation asez juste je trouve de Skitty Bitty, qui a fait une vidéo s'intitulant. Je déteste Tears Of The Kingdom (son de vine boom ou autre a chaque mot).
+Pour cette partie je vais m'appuyer sur le travail et l'observation asez juste je trouve de Skitty Bitty, qui a fait une vidéo s'intitulant. Je déteste Tears Of The Kingdom (son de vine boom ou autre a chaque mot).
 
 Si on soustrait tous ce qui est dit subjectivement dans cette vidéo qui dure 3 heures 30 environ, alors on peut quand même noter de très bonnes critiques, je ne vais pas vous les redonner parce que bah, allez voir la vidéo vous même en fait, mais.
 

@@ -1077,7 +1077,7 @@ It generally shows itself simply as **nightmares in the dreams** of people, but 
 
 Nowadays, the **old magic is so thin** that not a single occurence has happened for **hundred of years**.
 
-But the tradition is still present in the fact that **all form of gold is banned** in high places, **replaced by silver**.
+But the tradition is still present in the fact that **all form of gold is banned**, in clothes, and jewels, mined gold is immediately discared, in high places, **replaced by silver**.
 
 ---
 

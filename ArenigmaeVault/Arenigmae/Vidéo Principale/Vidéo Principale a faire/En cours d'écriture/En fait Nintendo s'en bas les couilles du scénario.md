@@ -105,7 +105,7 @@ Un aveu de faiblesse de la part des développeurs mais qui peut être justifié 
 
 Sauf que NON.
 
-Parce que dans Wind Waker c'est pareil, beaucoup d'éléments du scénario sont soit ressemblants a Ocarina of Time soit sont des références directes a Ocarina of Time, et à la fin, y'a aussi, Zelda emprisonné par Ganondorf qui nous parle.
+Parce que dans Wind Waker c'est pareil, beaucoup d'éléments du scénario sont soit ressemblants à Ocarina of Time soit sont des références directes à Ocarina of Time, et à la fin, y'a aussi, Zelda emprisonné par Ganondorf qui nous parle.
 
 Bon c'est franchement fait de manière plus subtile et Wind Waker à de mon avis un meilleur scénario que Twilight Princess, ne serait-ce que par Ganondorf.
 
@@ -115,7 +115,11 @@ Ganondorf tiens parlons en, dans Twilight Princess il est vraiment sorti de sous
 Pour dégager Xanto qui aurait vraiment, mais alors vraiment pu servir d'Antagoniste principal et donc distinguer ce jeu en autre chose que vivant dans l'ombre d'un autre.
 *Animation des boîtes du jeu*
 
-Je sors les deux trous principaux du jeu mais y'en a tellement d'autres, on va les faire rapidement.
+Mini parenthèse mais ce truc de la part de Zelda et de TP c'est aussi Nintendo qui se cherche après Ocarina of Time, dans un temps ou la boîte allait pas très bien, et ils se sont sortis de ce pétrin qu'en 2011 voire 2017.
+
+Bref revenons au sujets de TP.
+
+J'ai sortis les deux trous principaux du jeu mais y'en a, TELLEment d'autres, on va les faire rapidement.
 
 - Pourquoi au début du jeu lors de l'attaque est ce que les bulbins ne capturent pas Link avec le reste des enfants.
 
@@ -129,7 +133,7 @@ Je suis sur, qu'on pourrait trouver des arguments a tous cela, j'en suis certain
 
 Et c'est vraiment dommage parce que je trouve qu'un Zelda, avec une ambiance aussi forte et dark, pourrait vraiment bien marcher, surtout avec une histoire et un scénario cohérent.
 
-Ce jeu en plus, techniquement, existe, il s'appelle Elden Ring.
+Le jeu que je décris en plus, techniquement, existe.
 
 ELDEN RING
 
@@ -201,9 +205,40 @@ Et vous savez pourquoi ? C'est dans le titre hein...
 
 Parce que Nintendo s'en fout du scénario, il préfère le gameplay, et le scénario s'y est plié.
 
-Et OH mon dieu qu'est ce qu'on peut observer encore plus ce problème 6 ans plus tard.
+Je pense que vous comprenez a comprendre le pattern, voire même avant de commencer cette vidéo, et j'ai un vrais propos, mais avant tous faut que je parle du dernier gros zelda.
+
+Parce que OH mon dieu qu'est ce qu'on peut observer encore plus ce problème 6 ans plus tard.
 ## Tears Of The Kingdom
-La critique du jeu par Skitty Bitty est excellente et au delà de soulever plein de problème des Game Design basique, iel critique particulièrement le scénario du jeu.
+
+Ce jeu est l'exemple parfait du problème de Nintendo, c'est, un paquet d'or en terme de gameplay, c'est la montagne solitaire du jeu vidéo.
+
+Même si il y a quand même beaucoup de problèmes de design qui fait que je préfèrerais toujours BOTW, les voicis. 
+
+- Répétition du roster des ennemis par rapport à BOTW
+- Tous les sanctuaires peuvent être cheese en moins de 5 secondes
+- Les profondeurs sont nulles
+- La structure est la même
+- Les dongeons sont ennuyants
+- Les quêtes secondaires sont nulles et pas intéressantes
+- Le ciel est pas assez exploité
+- La map est la même que botw
+- Donc l'exploration est inutile
+- Les mécaniques principales rendent le joueur trop puissant
+- C'est trop un jeu vidéo (lié a la vidéo)
+
+Bonne lecture.
+
+Le simple fait d'avoir mis en place des mécaniques comme celle-là sur une console aussi vieille est une prouesse, j'ai beau pas aimé ce jeu je trouve ça adimrable.
+
+Donc, le gameplay, est super, et à l'opposé du spectre, on a l'histoire.
+
+*C'est vraiment un gros tas de merde*
+
+Pour cette courte partie je vais m'appuyer un peu sur le travail et l'observation asez juste je trouve de Skitty Bitty, qui a fait une vidéo s'intitulant. Je déteste Tears Of The Kingdom (son de vine boom ou autre a chaque mot).
+
+Si on soustrait tous ce qui est dit subjectivement dans cette vidéo qui dure 3 heures 30 environ, alors on peut quand même noter de très bonnes critiques, je ne vais pas vous les redonner parce que bah, allez voir la vidéo vous même en fait, mais.
+
+Au delà de soulever plein de problème des Game Design basique que avec lesquelles je suis d'accord, iel critique aussi le scénario du jeu, et c'est terrible.
 
 "Demon King - Secret stone"
 ## La Timeline Zelda

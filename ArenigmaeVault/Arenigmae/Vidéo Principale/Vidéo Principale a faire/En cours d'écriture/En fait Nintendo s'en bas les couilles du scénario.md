@@ -112,10 +112,10 @@ Bon c'est franchement fait de manière plus subtile et Wind Waker à de mon avis
 Ganondorf tiens parlons en, dans Twilight Princess il est vraiment sorti de sous le chapeau.
 *Kirby hat animation terminal montage*
 
-Pour dégager Xanto qui aurait vraiment, mais alors vraiment pu servir d'Antagoniste principal et donc distinguer ce jeu en autre chose que vivant dans l'ombre 
+Pour dégager Xanto qui aurait vraiment, mais alors vraiment pu servir d'Antagoniste principal et donc distinguer ce jeu en autre chose que vivant dans l'ombre d'un autre.
 *Animation des boîtes du jeu*
 
-Bon puis la je sors les deux trous principaux du jeu mais y'en a tellement d'autres, on va les faire rapidement.
+Je sors les deux trous principaux du jeu mais y'en a tellement d'autres, on va les faire rapidement.
 
 - Pourquoi au début du jeu lors de l'attaque est ce que les bulbins ne capturent pas Link avec le reste des enfants.
 
@@ -123,19 +123,95 @@ Bon puis la je sors les deux trous principaux du jeu mais y'en a tellement d'aut
   
 - Donc pourquoi est ce que Xanto, un personnage qui a l'air au début, d'avoir eu l'intelligence et la capacité de prendre le château d'Hyrule et l'ensemble du royaume, ne va pas directement voir Link dans sa cellule, en sachant aussi que Midona, et un des cristaux de l'ombre se balade toujours dans la nature.
 
-- Mais encore pire c'est que Xanto sur la fin, est en fait un fou, pathétique, impulsif, qui manque de prévoyance, et qui n'a obtenu ses pouvoirs que par quelqu'un d'autre.
+- Mais encore pire c'est que Xanto sur la fin, est en fait montré comme un fou, pathétique, impulsif, qui manque de prévoyance, et qui n'a obtenu ses pouvoirs que par quelqu'un d'autre, donc comment aurait-il pu avoir l'intelligence de garder Link au cellule au lieu de le tuer tous de suite, ou même de prendre le foutu château d'Hyrule en moins d'un quart d'heure.
 
-Je suis sur, qu'on pourrait trouver des arguments a tous cela, j'en suis certains, mais ce sera sûrement en faisant des spéculations sur un scénario qu'on connait, je ne devrais pas avoir a faire de la recherche pour justifier les problèmes de mon histoire.
+Je suis sur, qu'on pourrait trouver des arguments a tous cela, j'en suis certains, mais ce sera sûrement en faisant des spéculations sur l'histoire, je ne devrais pas avoir a faire de la recherche sur Internet, 20 ans après, pour justifier les problèmes de mon scénario.
+
+Et c'est vraiment dommage parce que je trouve qu'un Zelda, avec une ambiance aussi forte et dark, pourrait vraiment bien marcher, surtout avec une histoire et un scénario cohérent.
+
+Ce jeu en plus, techniquement, existe, il s'appelle Elden Ring.
+
+ELDEN RING
+
+Hmm, non on ira sur ce sujet plus tard je pense. Mais c'est une super transition pour aller voir comment Nintendo se débrouille pour faire des scénarios aujourd'hui.
+
+Elden Ring s'inspire sur beaucoup beaucoup d'aspects de Zelda et ses mécaniques. Mais Elden ring, est avant tout, un monde ouvert, sorti en 2022.
+
+Je me demande si Nintendo a sorti un jeu vidéo avant qui aurait pu révolutionner le principe du monde ouvert avant 2022.
 
 ## Breath Of The Wild
+*Breast of the wild*
+Est ce que l'histoire de Breath of The Wild est intéressante ?
 
+En vrai de vrai oui, elle est hyper intéressante.
 
+On a ce thème important de la princesse Zelda ou on la découvre comme étant quelqu'un passionné mais mis sous pression par son entourage et notamment son père pour qu'elle développe son pouvoir contre Ganon. 
+
+Et même Link est aussi plutôt bien développé, que ce soit son personnage, ou la relation qu'il a avec la princesse elle même. Lui aussi est sous pression de toujours faire de son mieux, expliquant ainsi le fait de très peu parler, et ça résonne avec la princesse qui trouve du confort dans ce lien et va s'ouvrir à lui progressivement.
+
+Ce thème abordé peut aussi être contextualisé avec le pays par lequel il est écrit. 
+
+Le Japon est un pays connu pour sa discipline du travail mais aussi pour son horrible culture du travail et de crunch, son énorme taux de suicide chez les jeunes étudiants japonais, et pour la pression de toujours bien faire et paraître au top devant les autres.
+
+Comment est ce que cette pression exprimé dans le début de notre histoire, est-elle répondu par le monde de Zelda ? Par de la compassion.
+
+Parce que Zelda et Link sont aussi entourés des 4 champions pilotant les 4 bêtes divines, tous étant amis avec elle et Link, avec quelques exceptions. Cette dynamique forme un espèce de famille de personnage, qui nous montre que ce n'est pas grave de ne pas se donner a fond tant que l'ont est avec les personnes qu'on aime.
+
+Et ensuite se fait immédiatement punir.
+
+Puisque quand la calamité se réveille, Zelda n'a toujours pas réveiller son pouvoir, impliquant qu'elle ne s'est pas assez donné, ses quatre amis meurent et son preux chevalier est plongé dans un coma pendant 100 ans.
+
+Certes elle réveille son pouvoir grâce a l'affection qu'elle porte a Link, on pourrait apporter cet argument, mais jamais vous m'enlèverez le fait que 4 personnages ont du mourir et se sacrifier pour cet instant. Si Zelda avait réveillé son pouvoir avant, alors elle aurait pu sauver tous le monde.
+
+Et il semble que le jeu soit conscient de ça, puisqu'on trouve le journal de son père, écrivant a quel point il regrette de l'avoir mis sous pression et veut se racheter, mais il meurt avant de lui avoir dit.
+
+On pourrait avancer la chose suivante, breath of the wild veut nous dire que l'amitié est plus importante que le travail, et que les choses non dites ne peuvent laisser que des regrets a nos personnages une fois partis, ça renforce le début du jeu.
+
+Sauf qu'à la fin de ce même jeu, Zelda utilise parfaitement son pouvoir après 100 ans de sacrifice pour contenir Ganon et sans aucun dommage mental ou physique.
+
+Le jeu nous tabasse par ses cinématiques qu'une culture du travail et du sacrifice n'est pas la solution et pourtant c'est par un siècle d'enfermement, 5 morts et demi, et probablement bien d'autres, qu'on peut battre le dernier boss.
+
+Si vous sacrifiez assez de vous même, voire vos proches, alors vous arriverez a vos fins.
+
+Je sais bien que c'est pas le message que ce jeu donne, peut-être même qu'il n'y avait pas de message.
+
+J'essaye peut-être de trouver un message la ou il n'y en a pas, et c'est fort probable.
+
+Parce que maintenant l'équipe au scénario de BOTW ne sont pas seulement deux personnes comme dans Twilight Princess mais... Attendez, comment ça...
+
+Ok donc en fait depuis le début de cette vidéo si vous allez regardez les crédits des jeux desquelles on parle on peut observer qu'il n'y a pas d'équipe dédié au scénario.
+
+Il y a des scripts supervisors, ou juste un crédit pour le script. C'est quoi un script ?
+
+Au cinéma et aussi dans le jeu vidéo, un script, c'est quelqu'un qui va coordonner le scénario et la production, ou dans le jeu vidéo, le scénario, et le game design, pour garder le tout cohérent.
+
+C'est un rôle qui est hyper important et extrêmement utile, mais, c'est pas un scénariste, donc les personnes qui ont écrit les dialogues et l'histoire n'ont pas été crédités en tant que scénariste ou écrivains, puisqu'ils ne sont pas scénaristes, ni écrivain.
+
+Dans le Iwata Ask de Twilight Princess, on retrouve Aya Kyogoku, une des scripte du jeu. Le seul rôle dans les crédits ayant un rapport avec le scénario. 
+
+Elle s'est chargé de l'écriture des dialogues de beaucoup de NPC du jeu, mais aussi, de certains events techniques, de la supervisation de la traduction de ces dialogues, et de la tutorialisation, 
+
+Est ce que vous vous rendez compte d'à quel point ces rôles sont différents, le seul point commun étant l'écriture de dialogue. Sûrement qu'elle n'était pas seule, mais le taff monstrueux que demande chaque discipline individuelle est terrible et ne laisse pas la place a l'écriture d'une histoire profonde.
+
+Pareil dans Breath of the Wild pour y retourner, le Script Supervisor est Akihito Toda, je n'ai trouvé aucune interview de lui mais j'ai appris qu'il est officiellement scénariste freelance, donc c'est déjà une avancée.
+
+Et en soit c'est normal pour un jeu de cette taille, mais le fait est que c'est en second plan. Nintendo a engagé un scénariste parce qu'il en fallait un et pour le strict minimum, une histoire intéressante en surface mais peu faite pour une lecture plus profonde car contradictoire.
+
+Et vous savez pourquoi ? C'est dans le titre hein...
+
+Parce que Nintendo s'en fout du scénario, il préfère le gameplay, et le scénario s'y est plié.
+
+Et OH mon dieu qu'est ce qu'on peut observer encore plus ce problème 6 ans plus tard.
 ## Tears Of The Kingdom
-La critique du jeu par Skitty Bitty est excellente et au dela de soulever plein de problème des Game Design basique, iel critique particulièrement le scénario du jeu.
+La critique du jeu par Skitty Bitty est excellente et au delà de soulever plein de problème des Game Design basique, iel critique particulièrement le scénario du jeu.
 
 "Demon King - Secret stone"
 ## La Timeline Zelda
+ C'est bête de se dire que Nintendo a mis des années a se mettre a écrire des bon scénarios pour ses jeux, et encore aujourd'hui les met au second plan au profit du gameplay.
+ 
+Sauf qu'encore une fois, c'est faux. Puisque Link's Awakening existe.
 ## Link's Awakening
+
 ## Nintendo et les histoires
 
 Il y a effectivement un seul jeu vidéo de Nintendo a part Link's Awakening qui en réalité a une histoire intéressante c'est (cut to mario galaxy title)

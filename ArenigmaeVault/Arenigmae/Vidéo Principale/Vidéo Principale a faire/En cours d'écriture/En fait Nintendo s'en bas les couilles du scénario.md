@@ -240,11 +240,15 @@ Donc, le gameplay, est super, et à l'opposé du spectre, on a l'histoire.
 
 Pour cette partie je vais m'appuyer sur le travail et l'observation asez juste je trouve de Skitty Bitty, qui a fait une vidéo s'intitulant. Je déteste Tears Of The Kingdom (son de vine boom ou autre a chaque mot).
 
-Si on soustrait tous ce qui est dit subjectivement dans cette vidéo qui dure 3 heures 30 environ, alors on peut quand même noter de très bonnes critiques, je ne vais pas vous les redonner parce que bah, allez voir la vidéo vous même en fait, mais.
+Si on soustrait tous ce qui est dit subjectif dans cette vidéo qui dure 3 heures 30 environ, alors on peut quand même noter de très bonnes critiques, je ne vais pas vous les redonner parce que bah, allez voir la vidéo vous même en fait, je tiens pas a me retrouver chez Hbomberguy, mais.
 
-Au delà de soulever plein de problème des Game Design basique que avec lesquelles je suis d'accord, iel critique aussi le scénario du jeu, et c'est terrible.
+Au delà de soulever plein de problème des Game Design basique que avec lesquelles je suis d'accord et que j'ai évoqué toute a l'heure, iel critique aussi le scénario du jeu, et c'est merdique.
 
 "Demon King - Secret stone"
+
+On va le résumer un peu.
+
+
 ## La Timeline Zelda
  C'est bête de se dire que Nintendo a mis des années a se mettre a écrire des bon scénarios pour ses jeux, et encore aujourd'hui les met au second plan au profit du gameplay.
  
